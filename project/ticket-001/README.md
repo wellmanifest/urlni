@@ -1,19 +1,21 @@
-# Ticket 001. Define and verify URLNI addressing
+# Ticket 001. Install the published URLNI governance baseline
 
 - **ID**: ticket-001
 - **Owner**: unresolved:human
 - **Status**: IN_PROGRESS
-- **Workflow state**: EDIT
+- **Workflow state**: VALIDATION
 - **Created**: 2026-12-17
 
 ## Goal and scope
 
-SESSION_EXECUTION_AUTHORIZATION records the request to develop URLNI and create
-the public standard repository. The deliverable is the [addressing
-contract](../../docs/information/addressing.md), its workflow, a schema and
-an offline validator. The first ticket adopts the published governance package.
+SESSION_EXECUTION_AUTHORIZATION covers the request to continue testing and
+delivering URLNI through protected publication. The local controller recovered
+the expired reservation under the repository idle policy. The controlled split
+retains the published native governance files in this ticket. The address
+schema, documentation and tests remain in the verified Git bundle and at the
+previous PR head. Their delivery follows [issue 4](https://github.com/wellmanifest/urlni/issues/4).
 
 ## Acceptance criteria
 
-- [x] AC-01: The four roles are documented and the schema and validator accept
-  the documented example and reject invalid descriptors.
+- [ ] AC-01. Verify the pinned governance baseline against the native gate and
+  publish it through the repository's independent validation.
